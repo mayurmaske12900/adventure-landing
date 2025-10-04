@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discover Your Next Adventure — Travel</title>
+  <meta name="description" content="Discover incredible destinations, compare deals on flights and hotels, and book unforgettable tours and experiences all in one place." />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Fallback favicon -->
+  <link rel="icon" href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=64&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b9c7a6f6e4c7e8b7a7f6d1a58bece0d" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#home">Travelly</a>
+      <nav class="nav-links">
+        <a href="#destinations">Destinations</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#about">About</a>
+        <a href="#footer">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="wrap hero-inner" data-anim="zoom">
+      <div class="hero-left" data-anim="fade-up">
+        <h1>Discover Your Next Adventure</h1>
+        <p class="lead">
+          We are your essential guide to effortless travel planning. Discover incredible destinations,
+          compare deals on flights and hotels, and book unforgettable tours and experiences all in one place.
+        </p>
+
+        <!-- SEARCH / BOOKING FORM -->
+        <form id="search-form" class="search-form" autocomplete="off" data-anim="fade-up">
+          <div class="row">
+            <label class="field">
+              <span class="label-text">Destination</span>
+              <input type="text" id="destination" placeholder="e.g. Bali, Paris, New York" required>
+            </label>
+            <label class="field">
+              <span class="label-text">Date</span>
+              <input type="date" id="date">
+            </label>
+            <label class="field">
+              <span class="label-text">Guests</span>
+              <select id="guests">
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="row actions">
+            <button type="submit" class="cta">Explore Destinations</button>
+            <a class="secondary" href="#destinations">Best for Broad Discovery / Inspiration</a>
+          </div>
+        </form>
+
+      </div>
+
+      <div class="hero-right" data-anim="fade-left">
+        <!-- 3 small promo cards that hint at destinations -->
+        <div class="promo-grid">
+          <div class="promo card-beach">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b9c7a6f6e4c7e8b7a7f6d1a58bece0d" alt="Beach">
+            <div class="promo-caption"><strong>Sunny Beach</strong><span>From ₹6,499</span></div>
+          </div>
+          <div class="promo card-city">
+            <img src="https://images.unsplash.com/photo-1508051123996-69f8caf4891d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5b0a2b62f8d8b7b2b2a9d4b6a6f7ac2f" alt="City">
+            <div class="promo-caption"><strong>City Escapes</strong><span>From ₹8,999</span></div>
+          </div>
+          <div class="promo card-mountains">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8f0f0c9a0b7dcd63e6e8a1e6d2f1a5b2" alt="Mountains">
+            <div class="promo-caption"><strong>Wild Mountains</strong><span>From ₹4,499</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" class="section" data-anim="fade-up">
+    <div class="wrap">
+      <h2 class="section-title">Top Destinations</h2>
+      <p class="section-sub">Handpicked deals for beach lovers, city explorers, and mountain seekers.</p>
+
+      <div class="cards-grid">
+        <article class="card" data-anim="zoom">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b9c7a6f6e4c7e8b7a7f6d1a58bece0d" alt="Beach">
+          <div class="card-body">
+            <h3>Paradise Beach</h3>
+            <p>White sand, clear water, relaxing stays. Perfect for romantic getaways.</p>
+            <div class="card-actions">
+              <a href="#search" class="btn-small">View Deal</a>
+              <a href="#" class="link">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-anim="zoom">
+          <img src="https://images.unsplash.com/photo-1488747279002-c8523379faaa?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8b3a3b6a1e3b5c7b0e9a1f9b6b2c3d4a" alt="City">
+          <div class="card-body">
+            <h3>Iconic City Tours</h3>
+            <p>Explore museums, culinary hotspots and iconic skylines with guided tours.</p>
+            <div class="card-actions">
+              <a href="#search" class="btn-small">View Deal</a>
+              <a href="#" class="link">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-anim="zoom">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8f0f0c9a0b7dcd63e6e8a1e6d2f1a5b2" alt="Mountains">
+          <div class="card-body">
+            <h3>Mountain Adventure</h3>
+            <p>Hiking, camps, and stargazing — an escape to raw nature and fresh air.</p>
+            <div class="card-actions">
+              <a href="#search" class="btn-small">View Deal</a>
+              <a href="#" class="link">Details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section alt" data-anim="fade-up">
+    <div class="wrap">
+      <h2 class="section-title">What Travellers Say</h2>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial" data-anim="fade-up">
+          <p>“Amazing booking experience — I found a perfect beach package in minutes!”</p>
+          <cite>— Ayesha, Mumbai</cite>
+        </blockquote>
+        <blockquote class="testimonial" data-anim="fade-up">
+          <p>“Great deals and smooth support. Our family loved the mountain getaway.”</p>
+          <cite>— Rohit, Pune</cite>
+        </blockquote>
+        <blockquote class="testimonial" data-anim="fade-up">
+          <p>“User-friendly, beautiful images, and excellent recommendations.”</p>
+          <cite>— Sara, Delhi</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section" data-anim="fade-up">
+    <div class="wrap about-grid">
+      <div>
+        <h2>About Us</h2>
+        <p>We are your essential guide to effortless travel planning. Discover incredible destinations, compare deals on flights and hotels, and book unforgettable tours and experiences all in one place.</p>
+        <ul class="bullets">
+          <li>Handpicked packages</li>
+          <li>Secure bookings & best-price guarantee</li>
+          <li>Supportive customer service</li>
+        </ul>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f3e2cf9c6b9bf3d9b4d3b8f4a0b2c7d" alt="Travel Team">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>Travelly</h3>
+        <p>Trusted travel planning & booking. Follow us for deals and inspiration.</p>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+    <div class="copyright">© 2025 Travelly — All rights reserved.</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

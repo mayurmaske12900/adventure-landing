@@ -1,0 +1,138 @@
+/* ---------- VARIABLES & RESET ---------- */
+:root{
+  --sky: #60bdf2;        /* sky blue */
+  --coral: #ff6b4a;      /* CTA accent */
+  --white: #ffffff;
+  --nav-bg: rgba(255,255,255,0.85);
+  --text: #0e1726;       /* dark navy */
+  --muted: #6b7280;
+  --card: #f7f9fb;
+  --glass: rgba(255,255,255,0.65);
+  --radius: 12px;
+  --maxwidth: 1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background: linear-gradient(180deg,#f7fbff 0%, #ffffff 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  scroll-behavior: smooth;
+  line-height:1.5;
+}
+
+/* ---------- WRAP ---------- */
+.wrap{
+  width:90%;
+  max-width:var(--maxwidth);
+  margin:0 auto;
+}
+
+/* ---------- NAV ---------- */
+.nav{
+  position:sticky; top:0; z-index:40;
+  backdrop-filter: blur(6px);
+  background:var(--nav-bg);
+  box-shadow: 0 6px 20px rgba(10,20,40,0.06);
+}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:0.9rem 0}
+.brand{font-family:"Poppins",sans-serif;font-weight:700;color:var(--sky);text-decoration:none;font-size:1.1rem}
+.nav-links{display:flex;gap:1.1rem}
+.nav-links a{color:var(--text);text-decoration:none;font-weight:500;font-size:0.95rem;opacity:0.9}
+.nav-links a:hover{color:var(--sky)}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;
+  min-height:72vh;
+  display:flex;align-items:center;
+  padding:2.8rem 0 3.2rem;
+  margin-top:0.4rem;
+}
+.hero .overlay{
+  position:absolute;inset:0;background:
+    linear-gradient(120deg, rgba(96,189,242,0.18) 0%, rgba(255,107,74,0.04) 60%),
+    linear-gradient(180deg, rgba(10,20,40,0.03), rgba(255,255,255,0.0));
+  border-radius:0;
+  pointer-events:none;
+}
+.hero-inner{display:flex;gap:2rem;align-items:stretch;z-index:2;width:100%}
+.hero-left{flex:1;max-width:640px;padding:2rem;background:transparent}
+.hero-left h1{font-family:"Poppins",sans-serif;font-size:2.25rem;color:var(--text);margin-bottom:0.6rem;line-height:1.05}
+.lead{color:var(--muted);margin-bottom:1.1rem}
+
+/* Search form */
+.search-form{background:rgba(255,255,255,0.95);padding:1rem;border-radius:14px;box-shadow:0 10px 30px rgba(10,20,40,0.06)}
+.row{display:flex;gap:0.9rem;align-items:center}
+.field{flex:1;display:flex;flex-direction:column}
+.label-text{font-size:0.75rem;color:var(--muted);margin-bottom:0.25rem}
+input[type="text"],input[type="date"],select{
+  padding:0.55rem 0.8rem;border-radius:8px;border:1px solid #e6eef7;background:var(--card);font-size:0.95rem;color:var(--text)
+}
+.actions{margin-top:0.8rem;justify-content:space-between}
+.cta{background:linear-gradient(90deg,var(--coral),#ff8a6b);color:white;padding:0.6rem 1rem;border-radius:10px;border:none;font-weight:700;cursor:pointer;box-shadow:0 8px 22px rgba(255,107,74,0.15)}
+.secondary{display:inline-flex;align-items:center;color:var(--sky);text-decoration:none;font-weight:600;padding-left:0.6rem}
+
+/* HERO RIGHT PROMOS */
+.hero-right{width:420px;display:flex;align-items:center;justify-content:center}
+.promo-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.promo{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(10,20,40,0.06)}
+.promo img{display:block;width:100%;height:150px;object-fit:cover}
+.promo-caption{position:absolute;left:0;right:0;bottom:0;padding:0.6rem 0.8rem;background:linear-gradient(180deg, transparent, rgba(0,0,0,0.45));color:white;display:flex;justify-content:space-between;font-weight:600;align-items:center}
+
+/* ---------- SECTIONS ---------- */
+.section{padding:3.2rem 0}
+.section.alt{background:linear-gradient(180deg,#f0f8ff, #ffffff)}
+.section-title{font-family:"Poppins",sans-serif;font-size:1.5rem;color:var(--text);margin-bottom:0.4rem}
+.section-sub{color:var(--muted);margin-bottom:1.2rem}
+
+/* Cards grid */
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.card{background:var(--white);border-radius:12px;overflow:hidden;box-shadow:0 14px 40px rgba(10,20,40,0.06);transition:transform .28s ease,box-shadow .28s ease}
+.card img{width:100%;height:170px;object-fit:cover}
+.card-body{padding:1rem}
+.card h3{font-family:"Poppins",sans-serif;margin-bottom:0.3rem}
+.card p{color:var(--muted);font-size:0.95rem;margin-bottom:0.8rem}
+.card-actions{display:flex;gap:0.6rem;align-items:center}
+.btn-small{background:var(--sky);color:white;padding:0.45rem 0.7rem;border-radius:8px;text-decoration:none;font-weight:600}
+.link{color:var(--muted);text-decoration:none;font-weight:600}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(10,20,40,0.10)}
+
+/* Testimonials */
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.testimonial{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 6px 18px rgba(10,20,40,0.04)}
+.testimonial p{font-style:italic;color:var(--text);margin-bottom:0.6rem}
+.testimonial cite{display:block;color:var(--muted);font-weight:600}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center}
+.about-image img{width:100%;border-radius:12px;object-fit:cover;box-shadow:0 14px 40px rgba(10,20,40,0.06)}
+.bullets{margin-top:0.6rem;list-style:disc;padding-left:1.1rem;color:var(--muted)}
+
+/* FOOTER */
+.footer{padding:2rem 0;background:linear-gradient(180deg,#ffffff,#f7fbff);margin-top:2.2rem}
+.footer-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.footer .social a{display:inline-block;margin-left:0.5rem;padding:0.3rem 0.6rem;border-radius:8px;background:var(--card);text-decoration:none;color:var(--muted)}
+
+/* COPYRIGHT */
+footer .copyright{margin-top:1rem;text-align:center;color:var(--muted);font-size:0.9rem}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1000px){
+  .cards-grid{grid-template-columns:repeat(2,1fr)}
+  .testimonials-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .hero-right{display:none}
+}
+@media (max-width: 680px){
+  .nav-links{display:none}
+  .hero-left h1{font-size:1.6rem}
+  .cards-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .search-form .row{flex-direction:column}
+  .search-form{padding:0.9rem}
+  .promo img{height:120px}
+  .hero{padding:2.2rem 0}
+}
